@@ -2,18 +2,13 @@ package np.com.onlyrj.spring_jdbc.repository;
 
 
 import np.com.onlyrj.spring_jdbc.entity.Student;
-import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Component;
-import org.springframework.stereotype.Repository;
 
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-@Repository
 public class StudentRepository {
-
-    private
 
     String url = "jdbc:mysql://localhost:3306/onlyrj";
     String username = "root";
